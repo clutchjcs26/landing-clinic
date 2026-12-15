@@ -1,314 +1,367 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-AO">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PrimeCare Clinic provides trusted family medicine, pediatrics, cardiology, and laboratory testing with compassionate doctors and modern facilities.">
-  <meta name="keywords" content="PrimeCare Clinic, medical clinic, family doctor, pediatrics, cardiology, laboratory tests, healthcare">
-  <meta name="author" content="PrimeCare Clinic">
-  <meta property="og:title" content="PrimeCare Clinic | Trusted Medical Care for Every Stage of Life">
-  <meta property="og:description" content="Book same-week appointments with experienced physicians, advanced diagnostics, and patient-first care.">
-  <meta property="og:type" content="website">
-  <title>PrimeCare Clinic | Modern Family Healthcare</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preconnect" href="https://images.pexels.com">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Clínica PrimeCare em Alvalade, Luanda. Medicina Geral, Pediatria, Cardiologia e Análises Clínicas com marcação rápida no WhatsApp e preçário claro em Kz.">
+    <meta name="theme-color" content="#f5f9f8">
+    <title>Clínica PrimeCare Luanda | Saúde Moderna &amp; Marcação no WhatsApp</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b1c26'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%2316a394' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header" data-header>
-    <a class="brand" href="#hero" aria-label="PrimeCare Clinic home">
-      <span class="brand-mark">P</span>
-      <span>
-        <strong>PrimeCare</strong>
-        <small>Clinic</small>
-      </span>
-    </a>
+    <header class="site-header" id="top">
+        <div class="header-inner">
+            <a class="brand" href="#top" aria-label="Clínica PrimeCare Luanda">
+                <span class="brand-mark" aria-hidden="true">+</span>
+                <span class="brand-text">
+                    <strong>PrimeCare</strong>
+                    <small>Clínica · Alvalade</small>
+                </span>
+            </a>
 
-    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+            <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#especialidades">Especialidades</a>
+                <a href="#medicos">Corpo Clínico</a>
+                <a href="#faq">Dúvidas</a>
+                <a href="#agendar">Marcar Consulta</a>
+            </nav>
 
-    <nav class="site-nav" data-nav aria-label="Primary navigation">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#doctors">Doctors</a>
-      <a href="#faq">FAQ</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-cta" href="#contact">Book Visit</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="hero">
-      <div class="hero-media" aria-hidden="true">
-        <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1800&q=80" alt="">
-      </div>
-      <div class="hero-overlay"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">Patient-first care in one modern clinic</p>
-          <h1>Trusted medical care for every stage of life.</h1>
-          <p class="hero-subheadline">PrimeCare Clinic brings experienced doctors, advanced diagnostics, and warm support together so your family can get answers faster and feel cared for from the first visit.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contact">Book an Appointment</a>
-            <a class="button button-secondary" href="#services">Explore Services</a>
-          </div>
-          <div class="hero-proof" aria-label="Clinic highlights">
-            <span><strong>24k+</strong> patients cared for</span>
-            <span><strong>4.9/5</strong> average rating</span>
-            <span><strong>Same-week</strong> appointments</span>
-          </div>
-        </div>
-
-        <aside class="appointment-card reveal" aria-label="Appointment availability">
-          <p class="card-label">Today at PrimeCare</p>
-          <h2>Care when you need it.</h2>
-          <ul>
-            <li><span></span> General consultations from 8:00 AM</li>
-            <li><span></span> Pediatric slots available this week</li>
-            <li><span></span> Lab results delivered securely online</li>
-          </ul>
-          <a href="#contact" class="button button-primary">Schedule Now</a>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="container split-layout">
-        <div class="image-panel reveal">
-          <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=80" alt="PrimeCare Clinic physician speaking with a patient in a modern exam room">
-        </div>
-        <div class="section-copy reveal">
-          <p class="eyebrow">About the clinic</p>
-          <h2>Modern medicine delivered with clarity, comfort, and respect.</h2>
-          <p>PrimeCare Clinic is a multidisciplinary medical center designed around the patient experience. From preventive checkups to specialist referrals, our team coordinates care with transparent communication, evidence-based treatment, and a calm clinical environment.</p>
-          <div class="feature-list">
-            <article>
-              <strong>Coordinated care</strong>
-              <span>Your physician, specialists, and diagnostics work together around one care plan.</span>
-            </article>
-            <article>
-              <strong>Clear next steps</strong>
-              <span>Every appointment ends with practical guidance and easy follow-up options.</span>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section services" id="services">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Our services</p>
-          <h2>Complete care for everyday health needs.</h2>
-          <p>Access trusted primary care, family services, specialist support, and diagnostic testing in one convenient clinic.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card reveal">
-            <div class="icon-box">+</div>
-            <h3>General Consultation</h3>
-            <p>Personalized checkups, diagnosis, prescriptions, chronic care support, and preventive health guidance.</p>
-          </article>
-          <article class="service-card reveal">
-            <div class="icon-box">♡</div>
-            <h3>Pediatrics</h3>
-            <p>Gentle medical care for infants, children, and teens, including wellness visits and immunization guidance.</p>
-          </article>
-          <article class="service-card reveal">
-            <div class="icon-box">⌁</div>
-            <h3>Cardiology</h3>
-            <p>Heart health evaluations, blood pressure management, ECG screening, and specialist treatment planning.</p>
-          </article>
-          <article class="service-card reveal">
-            <div class="icon-box">⌬</div>
-            <h3>Laboratory Tests</h3>
-            <p>Fast, accurate blood work and diagnostic testing with secure results and physician interpretation.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section why">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Why choose us</p>
-          <h2>Built for confidence before, during, and after your visit.</h2>
-        </div>
-        <div class="why-grid">
-          <article class="why-item reveal">
-            <span>01</span>
-            <h3>Experienced medical team</h3>
-            <p>Board-certified physicians and caring nurses with deep experience across family and specialist medicine.</p>
-          </article>
-          <article class="why-item reveal">
-            <span>02</span>
-            <h3>Advanced diagnostics</h3>
-            <p>On-site laboratory services and modern clinical tools help reduce delays between symptoms and answers.</p>
-          </article>
-          <article class="why-item reveal">
-            <span>03</span>
-            <h3>Transparent communication</h3>
-            <p>Doctors explain your condition, options, and follow-up plan in plain language before you leave.</p>
-          </article>
-          <article class="why-item reveal">
-            <span>04</span>
-            <h3>Comfortable experience</h3>
-            <p>Efficient scheduling, warm reception, and quiet exam rooms make each visit feel organized and calm.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section doctors" id="doctors">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Meet our doctors</p>
-          <h2>Specialists who listen first.</h2>
-          <p>Our physicians combine clinical excellence with a thoughtful, human approach to care.</p>
-        </div>
-        <div class="doctor-grid">
-          <article class="doctor-card reveal">
-            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dr. Elena Morris, family medicine physician">
-            <div>
-              <h3>Dr. Elena Morris</h3>
-              <p>Family Medicine</p>
+            <div class="header-actions">
+                <a class="btn-header" href="#agendar">Agendar</a>
+                <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
-          </article>
-          <article class="doctor-card reveal">
-            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Marcus Reid, cardiologist">
-            <div>
-              <h3>Dr. Marcus Reid</h3>
-              <p>Cardiology</p>
+        </div>
+    </header>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel" aria-hidden="true">
+        <div class="drawer-head">
+            <span class="brand">
+                <span class="brand-mark" aria-hidden="true">+</span>
+                <span class="brand-text"><strong>PrimeCare</strong><small>Clínica · Alvalade</small></span>
+            </span>
+            <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+        </div>
+        <nav class="drawer-nav">
+            <a href="#especialidades" data-drawer-close>Especialidades &amp; Kz</a>
+            <a href="#medicos" data-drawer-close>Corpo Clínico</a>
+            <a href="#faq" data-drawer-close>Perguntas Frequentes</a>
+            <a href="#agendar" data-drawer-close>Marcar Consulta</a>
+        </nav>
+        <div class="drawer-foot">
+            <a class="btn btn-whatsapp btn-block" href="#agendar" data-drawer-close>Marcar no WhatsApp</a>
+        </div>
+    </aside>
+
+    <main>
+        <section class="hero">
+            <div class="hero-halo" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <div class="location-pill">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span>Alvalade, Luanda · Consultas hoje das 07h30 às 19h00</span>
+                    </div>
+
+                    <h1>Cuidado médico sereno, <em>preciso e humano.</em></h1>
+
+                    <p class="hero-lead">
+                        Medicina geral, pediatria, cardiologia e laboratório próprio num só lugar em Luanda. Vê o preçário transparente em Kz e marca a tua consulta em segundos pelo WhatsApp.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-whatsapp" href="#agendar">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                            <span>Marcar no WhatsApp</span>
+                        </a>
+                        <a class="btn btn-outline" href="#especialidades">Ver especialidades</a>
+                    </div>
+
+                    <div class="hero-metrics">
+                        <div>
+                            <strong>15.000 Kz</strong>
+                            <span>Consultas desde</span>
+                        </div>
+                        <div>
+                            <strong>24h</strong>
+                            <span>Resultados lab</span>
+                        </div>
+                        <div>
+                            <strong>4.9★</strong>
+                            <span>Satisfação</span>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="hero-stage" aria-label="Especialidades médicas em destaque">
+                    <div class="stage-card">
+                        <div class="stage-top">
+                            <span id="stage-counter">01 / 04</span>
+                            <span class="stage-status" id="stage-status">Vagas hoje</span>
+                        </div>
+
+                        <div class="stage-media">
+                            <img class="stage-img is-active" id="stage-img-a" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=82" alt="Consulta de Clínica Geral na PrimeCare">
+                            <img class="stage-img" id="stage-img-b" src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=82" alt="" aria-hidden="true">
+                            <div class="stage-scrim" aria-hidden="true"></div>
+                            <div class="stage-price-pill">
+                                <strong id="stage-price">15.000 Kz</strong>
+                                <span id="stage-note">Consulta completa</span>
+                            </div>
+                        </div>
+
+                        <div class="stage-info">
+                            <div>
+                                <h2 id="stage-title">Clínica Geral &amp; Família</h2>
+                                <p id="stage-desc">Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.</p>
+                            </div>
+                            <button type="button" class="stage-select-btn" id="stage-select-btn">Marcar</button>
+                        </div>
+
+                        <div class="stage-tabs" role="tablist" aria-label="Alternar especialidade médica">
+                            <button type="button" class="stage-tab is-active" role="tab" aria-selected="true" data-stage="0">
+                                <span class="tab-dot" style="--dot:#0e8578"></span>
+                                <span>Geral</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="1">
+                                <span class="tab-dot" style="--dot:#2563eb"></span>
+                                <span>Pediatria</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="2">
+                                <span class="tab-dot" style="--dot:#b45353"></span>
+                                <span>Cardio</span>
+                            </button>
+                            <button type="button" class="stage-tab" role="tab" aria-selected="false" data-stage="3">
+                                <span class="tab-dot" style="--dot:#0f766e"></span>
+                                <span>Análises</span>
+                            </button>
+                        </div>
+                    </div>
+                </aside>
             </div>
-          </article>
-          <article class="doctor-card reveal">
-            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Dr. Sofia Grant, pediatrician">
-            <div>
-              <h3>Dr. Sofia Grant</h3>
-              <p>Pediatrics</p>
+        </section>
+
+        <section class="trust-strip" aria-label="Garantias clínicas">
+            <div class="container trust-grid">
+                <p>Laboratório próprio no local</p>
+                <p>Resultados enviados por WhatsApp/PDF</p>
+                <p>Aceitamos seguros &amp; Multicaixa</p>
+                <p>Atendimento sem filas prolongadas</p>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
+        </section>
 
-    <section class="section testimonials">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Patient stories</p>
-          <h2>Care that patients recommend.</h2>
-        </div>
-        <div class="testimonial-grid">
-          <blockquote class="testimonial reveal">
-            <p>"PrimeCare made the whole process easy. The doctor listened carefully, explained my test results, and followed up the next day."</p>
-            <footer>Amelia R. <span>Annual wellness patient</span></footer>
-          </blockquote>
-          <blockquote class="testimonial reveal">
-            <p>"The pediatric team was wonderful with my son. The clinic feels clean, calm, and incredibly professional."</p>
-            <footer>Daniel K. <span>Parent</span></footer>
-          </blockquote>
-          <blockquote class="testimonial reveal">
-            <p>"I booked a cardiology visit quickly and left with a clear plan. It felt like premium healthcare without confusion."</p>
-            <footer>Priya S. <span>Cardiology patient</span></footer>
-          </blockquote>
-        </div>
-      </div>
-    </section>
+        <section class="section specialties-section" id="especialidades">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Especialidades &amp; Preçário</p>
+                        <h2>Cuidados completos para <em>toda a família.</em></h2>
+                    </div>
+                    <p class="section-sub">Valores claros em Kz sem surpresas. Escolhe uma especialidade para pré-preencher a tua marcação.</p>
+                </div>
 
-    <section class="section faq" id="faq">
-      <div class="container faq-layout">
-        <div class="section-copy reveal">
-          <p class="eyebrow">FAQ</p>
-          <h2>Helpful answers before your first appointment.</h2>
-          <p>Need something specific? Our front desk team can confirm availability, insurance details, and appointment preparation.</p>
+                <div class="spec-grid">
+                    <article class="spec-card">
+                        <span class="spec-price">15.000 Kz</span>
+                        <h3>Clínica Geral &amp; Família</h3>
+                        <p>Avaliação clínica completa, controlo de tensão e diabetes, atestados médicos e acompanhamento preventivo.</p>
+                        <button type="button" class="spec-btn" data-pick-spec="Clínica Geral (15.000 Kz)">Agendar Clínica Geral →</button>
+                    </article>
+
+                    <article class="spec-card">
+                        <span class="spec-price">18.000 Kz</span>
+                        <h3>Pediatria</h3>
+                        <p>Acompanhamento de bebés, crianças e adolescentes com atenção acolhedora e orientação aos pais.</p>
+                        <button type="button" class="spec-btn" data-pick-spec="Pediatria (18.000 Kz)">Agendar Pediatria →</button>
+                    </article>
+
+                    <article class="spec-card">
+                        <span class="spec-price">28.000 Kz</span>
+                        <h3>Cardiologia &amp; ECG</h3>
+                        <p>Avaliação cardiovascular completa, eletrocardiograma no local e plano personalizado de saúde cardíaca.</p>
+                        <button type="button" class="spec-btn" data-pick-spec="Cardiologia (28.000 Kz)">Agendar Cardiologia →</button>
+                    </article>
+
+                    <article class="spec-card">
+                        <span class="spec-price">Desde 8.000 Kz</span>
+                        <h3>Análises Clínicas</h3>
+                        <p>Colheita rápida, hemograma, perfil lipídico, malária, glicemia e check-up executivo com laudo em até 24h.</p>
+                        <button type="button" class="spec-btn" data-pick-spec="Análises Clínicas (desde 8.000 Kz)">Agendar Análises →</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section doctors-section" id="medicos">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Corpo clínico</p>
+                        <h2>Médicos que ouvem <em>com atenção.</em></h2>
+                    </div>
+                    <p class="section-sub">Equipa experiente focada em explicar cada diagnóstico com clareza e respeito pelo paciente.</p>
+                </div>
+
+                <div class="doctors-grid">
+                    <article class="doctor-card">
+                        <div class="doctor-photo">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80" alt="Dra. Helena Costa, Medicina Familiar" loading="lazy">
+                        </div>
+                        <div class="doctor-body">
+                            <span>Medicina Familiar</span>
+                            <h3>Dra. Helena Costa</h3>
+                            <p>12 anos de experiência em medicina preventiva e acompanhamento familiar contínuo.</p>
+                            <button type="button" class="pick-doctor" data-pick-doc="Dra. Helena Costa" data-pick-spec="Clínica Geral (15.000 Kz)">Marcar com Dra. Helena →</button>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <div class="doctor-photo">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80" alt="Dr. Marcos Mendes, Cardiologia" loading="lazy">
+                        </div>
+                        <div class="doctor-body">
+                            <span>Cardiologia</span>
+                            <h3>Dr. Marcos Mendes</h3>
+                            <p>Especialista em hipertensão, avaliação desportiva e exames cardiológicos modernos.</p>
+                            <button type="button" class="pick-doctor" data-pick-doc="Dr. Marcos Mendes" data-pick-spec="Cardiologia (28.000 Kz)">Marcar com Dr. Marcos →</button>
+                        </div>
+                    </article>
+
+                    <article class="doctor-card">
+                        <div class="doctor-photo">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80" alt="Dra. Sofia Ferreira, Pediatria" loading="lazy">
+                        </div>
+                        <div class="doctor-body">
+                            <span>Pediatria</span>
+                            <h3>Dra. Sofia Ferreira</h3>
+                            <p>Cuidado dedicado a recém-nascidos, nutrição infantil e consultas de desenvolvimento.</p>
+                            <button type="button" class="pick-doctor" data-pick-doc="Dra. Sofia Ferreira" data-pick-spec="Pediatria (18.000 Kz)">Marcar com Dra. Sofia →</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section faq-section" id="faq">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow">Perguntas frequentes</p>
+                        <h2>Informação clara antes da <em>tua consulta.</em></h2>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <details open>
+                        <summary>Preciso de fazer pré-pagamento para marcar consulta?</summary>
+                        <p>Não. Confirmas a tua hora gratuitamente pelo WhatsApp e o pagamento é feito na receção da clínica em TPA (Multicaixa), transferência ou dinheiro.</p>
+                    </details>
+                    <details>
+                        <summary>Aceitam seguros de saúde empresariais?</summary>
+                        <p>Sim, trabalhamos com os principais seguros de saúde em Angola e emitimos fatura detalhada para reembolso imediato.</p>
+                    </details>
+                    <details>
+                        <summary>Em quanto tempo saem os resultados de análises?</summary>
+                        <p>Testes rápidos ficam prontos no mesmo dia e análises de rotina são enviadas em PDF seguro em até 24 horas.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="section booking-section" id="agendar">
+            <div class="container booking-grid">
+                <div class="booking-copy">
+                    <p class="eyebrow">Agendamento rápido</p>
+                    <h2>Marca a tua consulta <em>pelo WhatsApp.</em></h2>
+                    <p>Escolhe a especialidade, o período que preferes e envia o pedido diretamente para a nossa receção. Respondemos com a hora exata confirmada.</p>
+
+                    <div class="clinic-info-box">
+                        <strong>Clínica PrimeCare · Luanda</strong>
+                        <p>Rua Comandante Gika, Alvalade — Luanda, Angola</p>
+                        <p>Seg–Sex: 07h30–19h00 · Sáb: 08h00–14h00</p>
+                        <p>Receção WhatsApp: +244 959 863 822</p>
+                    </div>
+                </div>
+
+                <form class="booking-form" id="clinic-form" novalidate>
+                    <div class="field">
+                        <label for="patient-name">Nome do paciente</label>
+                        <input id="patient-name" type="text" name="name" placeholder="Ex.: Carlos Alberto" required autocomplete="name">
+                    </div>
+
+                    <div class="two-col">
+                        <div class="field">
+                            <label for="spec-select">Especialidade</label>
+                            <select id="spec-select" name="specialty" required>
+                                <option value="Clínica Geral (15.000 Kz)">Clínica Geral — 15.000 Kz</option>
+                                <option value="Pediatria (18.000 Kz)">Pediatria — 18.000 Kz</option>
+                                <option value="Cardiologia (28.000 Kz)">Cardiologia — 28.000 Kz</option>
+                                <option value="Análises Clínicas (desde 8.000 Kz)">Análises Clínicas — desde 8.000 Kz</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="doctor-select">Médico preferencial</label>
+                            <select id="doctor-select" name="doctor">
+                                <option value="Primeiro disponível">Primeiro disponível</option>
+                                <option value="Dra. Helena Costa">Dra. Helena Costa</option>
+                                <option value="Dr. Marcos Mendes">Dr. Marcos Mendes</option>
+                                <option value="Dra. Sofia Ferreira">Dra. Sofia Ferreira</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="field">
+                            <label for="visit-day">Dia pretendido</label>
+                            <select id="visit-day" name="day">
+                                <option value="Hoje">Hoje</option>
+                                <option value="Amanhã">Amanhã</option>
+                                <option value="Esta semana">Esta semana</option>
+                                <option value="Sábado">Sábado</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="visit-period">Período</label>
+                            <select id="visit-period" name="period">
+                                <option value="Manhã (08h00 – 12h00)">Manhã (08h00 – 12h00)</option>
+                                <option value="Tarde (13h30 – 18h30)">Tarde (13h30 – 18h30)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="patient-notes">Motivo breve ou seguro (opcional)</label>
+                        <input id="patient-notes" type="text" name="notes" placeholder="Ex.: Check-up de rotina, consulta particular...">
+                    </div>
+
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+
+                    <button type="submit" class="btn btn-whatsapp btn-block">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                        <span>Confirmar Consulta no WhatsApp</span>
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p><strong>Clínica PrimeCare Luanda</strong> · Alvalade</p>
+            <span>Demo criada por <a href="https://clutchjcs26.github.io/portfolio/" target="_blank" rel="noopener noreferrer">Clutch.jcs Solutions</a> · WhatsApp +244 959 863 822</span>
         </div>
-        <div class="faq-list reveal">
-          <details open>
-            <summary>Do I need an appointment?</summary>
-            <p>Appointments are recommended for the shortest wait, but we reserve limited same-day openings for urgent primary care needs.</p>
-          </details>
-          <details>
-            <summary>Can I get laboratory tests at the clinic?</summary>
-            <p>Yes. PrimeCare offers common blood tests and diagnostic panels on site, with results reviewed by your physician.</p>
-          </details>
-          <details>
-            <summary>Do you treat children?</summary>
-            <p>Yes. Our pediatric care covers wellness visits, common illnesses, developmental checks, and ongoing family guidance.</p>
-          </details>
-          <details>
-            <summary>How quickly can I see a doctor?</summary>
-            <p>Most patients can book a general consultation within the same week, depending on the service and provider schedule.</p>
-          </details>
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section class="section contact" id="contact">
-      <div class="container contact-grid">
-        <div class="section-copy reveal">
-          <p class="eyebrow">Contact us</p>
-          <h2>Book your visit with PrimeCare Clinic.</h2>
-          <p>Tell us what you need and our care team will help match you with the right doctor or service.</p>
-          <div class="contact-details">
-            <a href="tel:+15550193200">+1 (555) 019-3200</a>
-            <a href="mailto:appointments@primecareclinic.com">appointments@primecareclinic.com</a>
-            <span>1280 Wellness Avenue, Suite 400</span>
-          </div>
-        </div>
-
-        <form class="contact-form reveal" aria-label="Appointment request form">
-          <label>
-            Full name
-            <input type="text" name="name" placeholder="Your name" required>
-          </label>
-          <label>
-            Email address
-            <input type="email" name="email" placeholder="you@example.com" required>
-          </label>
-          <label>
-            Service
-            <select name="service" required>
-              <option value="">Choose a service</option>
-              <option>General Consultation</option>
-              <option>Pediatrics</option>
-              <option>Cardiology</option>
-              <option>Laboratory Tests</option>
-            </select>
-          </label>
-          <label>
-            Message
-            <textarea name="message" rows="4" placeholder="How can we help?"></textarea>
-          </label>
-          <button class="button button-primary" type="submit">Request Appointment</button>
-          <p class="form-note" data-form-note>Your information is private and handled securely.</p>
-        </form>
-      </div>
-    </section>
-
-    <section class="final-cta">
-      <div class="container final-cta-inner reveal">
-        <div>
-          <p class="eyebrow">Your health deserves momentum</p>
-          <h2>Get expert care without the long wait.</h2>
-        </div>
-        <a class="button button-light" href="#contact">Start Your Appointment</a>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 PrimeCare Clinic. All rights reserved.</p>
-      <div>
-        <a href="#hero">Home</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
