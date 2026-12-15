@@ -202,16 +202,48 @@ const I18N = {
 };
 
 const SPECIALTIES = [
-    { value: "general", price: "15.000 Kz", accent: "#0e8578", tint: "rgba(14, 133, 120, 0.14)", image: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=82", pt: { status: "Vagas hoje", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.", note: "Consulta completa" }, en: { status: "Slots today", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care.", note: "Full visit" } },
-    { value: "pediatrics", price: "18.000 Kz", accent: "#2563eb", tint: "rgba(37, 99, 235, 0.14)", image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1200&q=82", pt: { status: "Atendimento suave", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo.", note: "Consulta pediátrica" }, en: { status: "Gentle care", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting.", note: "Pediatric visit" } },
-    { value: "cardiology", price: "28.000 Kz", accent: "#b45353", tint: "rgba(180, 83, 83, 0.14)", image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1200&q=82", pt: { status: "ECG incluído", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local.", note: "Consulta + ECG" }, en: { status: "ECG included", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG.", note: "Visit + ECG" } },
-    { value: "lab", price: "8.000 Kz", accent: "#0f766e", tint: "rgba(15, 118, 110, 0.15)", image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=82", pt: { status: "Laudo em 24h", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF.", note: "A partir de" }, en: { status: "24h reports", title: "On-Site Laboratory", desc: "Routine panels and rapid tests with secure digital PDF delivery.", note: "Starting from" } },
+    { value: "general", priceAoa: 15000, accent: "#0e8578", tint: "rgba(14, 133, 120, 0.14)", image: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=82", pt: { status: "Vagas hoje", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.", note: "Consulta completa", optLabel: "Clínica Geral" }, en: { status: "Slots today", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care.", note: "Full visit", optLabel: "General Medicine" } },
+    { value: "pediatrics", priceAoa: 18000, accent: "#2563eb", tint: "rgba(37, 99, 235, 0.14)", image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1200&q=82", pt: { status: "Atendimento suave", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo.", note: "Consulta pediátrica", optLabel: "Pediatria" }, en: { status: "Gentle care", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting.", note: "Pediatric visit", optLabel: "Pediatrics" } },
+    { value: "cardiology", priceAoa: 28000, accent: "#b45353", tint: "rgba(180, 83, 83, 0.14)", image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1200&q=82", pt: { status: "ECG incluído", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local.", note: "Consulta + ECG", optLabel: "Cardiologia" }, en: { status: "ECG included", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG.", note: "Visit + ECG", optLabel: "Cardiology" } },
+    { value: "lab", priceAoa: 8000, isFrom: true, accent: "#0f766e", tint: "rgba(15, 118, 110, 0.15)", image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=82", pt: { status: "Laudo em 24h", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF.", note: "A partir de", optLabel: "Análises Clínicas" }, en: { status: "24h reports", title: "On-Site Laboratory", desc: "Routine panels and rapid tests with secure digital PDF delivery.", note: "Starting from", optLabel: "Lab Tests" } },
 ];
 
+const CURRENCIES = {
+    AOA: { rate: 1, format: (v) => `${Math.round(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")} Kz` },
+    USD: { rate: 920, format: (v) => `$${Math.max(1, Math.round(v)).toLocaleString("en-US")}` },
+    EUR: { rate: 1000, format: (v) => `€${Math.max(1, Math.round(v)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+    BRL: { rate: 160, format: (v) => `R$ ${Math.max(5, Math.round(v / 5) * 5).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}` },
+};
+
 let currentLang = "pt";
+let currentCurrency = "AOA";
+let manualCurrency = false;
 let activeStage = 0;
 let imgSlot = "a";
 const stageTabs = document.querySelectorAll(".stage-tab");
+
+function formatMoney(aoa) {
+    const cfg = CURRENCIES[currentCurrency] || CURRENCIES.AOA;
+    return cfg.format(aoa / cfg.rate);
+}
+
+function updateMoneyNodes() {
+    const fromPrefix = currentLang === "pt" ? "Desde " : "From ";
+    document.querySelectorAll("[data-money-aoa]").forEach((el) => {
+        el.textContent = formatMoney(Number(el.dataset.moneyAoa));
+    });
+    document.querySelectorAll("[data-money-from]").forEach((el) => {
+        el.textContent = `${fromPrefix}${formatMoney(Number(el.dataset.moneyFrom))}`;
+    });
+    const specSelect = document.getElementById("spec-select");
+    SPECIALTIES.forEach((s) => {
+        const opt = specSelect.querySelector(`option[value="${s.value}"]`);
+        if (opt) {
+            const p = s.isFrom ? `${fromPrefix.toLowerCase()}${formatMoney(s.priceAoa)}` : formatMoney(s.priceAoa);
+            opt.textContent = `${s[currentLang].optLabel} — ${p}`;
+        }
+    });
+}
 
 function setStage(idx, swapImg = true) {
     activeStage = idx;
@@ -224,9 +256,9 @@ function setStage(idx, swapImg = true) {
     document.getElementById("stage-status").textContent = copy.status;
     document.getElementById("stage-title").textContent = copy.title;
     document.getElementById("stage-desc").textContent = copy.desc;
-    document.getElementById("stage-price").textContent = item.value === "lab"
-        ? (currentLang === "pt" ? "Desde 8.000 Kz" : "From 8.000 Kz")
-        : item.price;
+    document.getElementById("stage-price").textContent = item.isFrom
+        ? `${currentLang === "pt" ? "Desde " : "From "}${formatMoney(item.priceAoa)}`
+        : formatMoney(item.priceAoa);
     document.getElementById("stage-note").textContent = copy.note;
 
     const cur = imgSlot === "a" ? document.getElementById("stage-img-a") : document.getElementById("stage-img-b");
@@ -267,9 +299,23 @@ document.querySelectorAll("[data-pick-spec]").forEach((btn) => {
     });
 });
 
-function setLanguage(lang) {
+function setCurrency(cur, isUserAction = false) {
+    if (!CURRENCIES[cur]) return;
+    currentCurrency = cur;
+    if (isUserAction) manualCurrency = true;
+    document.querySelectorAll("[data-currency-select]").forEach((sel) => { sel.value = cur; });
+    updateMoneyNodes();
+    setStage(activeStage, false);
+    try { localStorage.setItem("primecare_currency", cur); } catch {}
+}
+
+function setLanguage(lang, isUserClick = false) {
     if (!I18N[lang]) return;
     currentLang = lang;
+    if (isUserClick) {
+        if (lang === "en" && currentCurrency === "AOA") setCurrency("USD", false);
+        else if (lang === "pt" && !manualCurrency && currentCurrency === "USD") setCurrency("AOA", false);
+    }
     const dict = I18N[lang];
     document.documentElement.lang = lang === "pt" ? "pt-AO" : "en";
     document.title = dict.pageTitle;
@@ -293,12 +339,16 @@ function setLanguage(lang) {
         btn.setAttribute("aria-pressed", String(on));
     });
 
+    updateMoneyNodes();
     setStage(activeStage, false);
     try { localStorage.setItem("primecare_lang", lang); } catch {}
 }
 
 document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+    btn.addEventListener("click", () => setLanguage(btn.dataset.lang, true));
+});
+document.querySelectorAll("[data-currency-select]").forEach((sel) => {
+    sel.addEventListener("change", () => setCurrency(sel.value, true));
 });
 
 const clinicForm = document.getElementById("clinic-form");
@@ -366,8 +416,17 @@ document.querySelectorAll("[data-drawer-close]").forEach((el) => el.addEventList
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
 
 try {
+    const params = new URLSearchParams(window.location.search);
+    const pLang = (params.get("lang") || "").toLowerCase();
+    const pCur = (params.get("cur") || "").toUpperCase();
     const saved = localStorage.getItem("primecare_lang");
-    if (saved === "en" || saved === "pt") currentLang = saved;
+    const savedCur = localStorage.getItem("primecare_currency");
+    if (pLang === "en" || pLang === "pt") currentLang = pLang;
+    else if (saved === "en" || saved === "pt") currentLang = saved;
+    if (CURRENCIES[pCur]) { currentCurrency = pCur; manualCurrency = true; }
+    else if (CURRENCIES[savedCur]) currentCurrency = savedCur;
+    else if (currentLang === "en") currentCurrency = "USD";
 } catch {}
 
-setLanguage(currentLang);
+setCurrency(currentCurrency, false);
+setLanguage(currentLang, false);

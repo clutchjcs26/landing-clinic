@@ -31,6 +31,12 @@
             </nav>
 
             <div class="header-actions">
+                <select class="currency-select" data-currency-select aria-label="Moeda / Currency">
+                    <option value="AOA">Kz</option>
+                    <option value="USD">US$</option>
+                    <option value="EUR">€ EUR</option>
+                    <option value="BRL">R$ BRL</option>
+                </select>
                 <div class="lang-switch" role="group" aria-label="Idioma / Language">
                     <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
                     <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
@@ -64,9 +70,17 @@
             <a href="#agendar" data-drawer-close data-i18n="nav.book">Marcar Consulta</a>
         </nav>
         <div class="drawer-foot">
-            <div class="lang-switch lang-switch--drawer" role="group" aria-label="Idioma / Language">
-                <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
-                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            <div class="drawer-controls">
+                <div class="lang-switch lang-switch--drawer" role="group" aria-label="Idioma / Language">
+                    <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
+                    <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+                </div>
+                <select class="currency-select" data-currency-select aria-label="Moeda / Currency">
+                    <option value="AOA">Kz (AOA)</option>
+                    <option value="USD">US$ (USD)</option>
+                    <option value="EUR">€ (EUR)</option>
+                    <option value="BRL">R$ (BRL)</option>
+                </select>
             </div>
             <a class="btn btn-whatsapp btn-block" href="#agendar" data-drawer-close data-i18n="hero.ctaPrimary">Marcar no WhatsApp</a>
         </div>
@@ -98,7 +112,7 @@
 
                     <div class="hero-metrics">
                         <div>
-                            <strong>15.000 Kz</strong>
+                            <strong data-money-aoa="15000">15.000 Kz</strong>
                             <span data-i18n="hero.m1">Consultas desde</span>
                         </div>
                         <div>
@@ -181,28 +195,28 @@
 
                 <div class="spec-grid">
                     <article class="spec-card">
-                        <span class="spec-price">15.000 Kz</span>
+                        <span class="spec-price" data-money-aoa="15000">15.000 Kz</span>
                         <h3 data-i18n="specs.c1Title">Clínica Geral &amp; Família</h3>
                         <p data-i18n="specs.c1Desc">Avaliação clínica completa, controlo de tensão e diabetes, atestados médicos e acompanhamento preventivo.</p>
                         <button type="button" class="spec-btn" data-pick-spec="general" data-i18n="specs.c1Cta">Agendar Clínica Geral →</button>
                     </article>
 
                     <article class="spec-card">
-                        <span class="spec-price">18.000 Kz</span>
+                        <span class="spec-price" data-money-aoa="18000">18.000 Kz</span>
                         <h3 data-i18n="specs.c2Title">Pediatria</h3>
                         <p data-i18n="specs.c2Desc">Acompanhamento de bebés, crianças e adolescentes com atenção acolhedora e orientação aos pais.</p>
                         <button type="button" class="spec-btn" data-pick-spec="pediatrics" data-i18n="specs.c2Cta">Agendar Pediatria →</button>
                     </article>
 
                     <article class="spec-card">
-                        <span class="spec-price">28.000 Kz</span>
+                        <span class="spec-price" data-money-aoa="28000">28.000 Kz</span>
                         <h3 data-i18n="specs.c3Title">Cardiologia &amp; ECG</h3>
                         <p data-i18n="specs.c3Desc">Avaliação cardiovascular completa, eletrocardiograma no local e plano personalizado de saúde cardíaca.</p>
                         <button type="button" class="spec-btn" data-pick-spec="cardiology" data-i18n="specs.c3Cta">Agendar Cardiologia →</button>
                     </article>
 
                     <article class="spec-card">
-                        <span class="spec-price" data-i18n="specs.c4Price">Desde 8.000 Kz</span>
+                        <span class="spec-price" data-money-from="8000">Desde 8.000 Kz</span>
                         <h3 data-i18n="specs.c4Title">Análises Clínicas</h3>
                         <p data-i18n="specs.c4Desc">Colheita rápida, hemograma, perfil lipídico, malária, glicemia e check-up executivo com laudo em até 24h.</p>
                         <button type="button" class="spec-btn" data-pick-spec="lab" data-i18n="specs.c4Cta">Agendar Análises →</button>

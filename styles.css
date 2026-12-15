@@ -68,7 +68,17 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 }
 .lang-btn:hover { color: var(--ink); }
 .lang-btn.is-active { background: var(--slate); color: #ffffff; }
-.lang-switch--drawer { justify-self: start; margin-bottom: 12px; }
+.lang-switch--drawer { justify-self: start; margin-bottom: 0; }
+.drawer-controls { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.currency-select {
+    height: 36px; padding: 0 10px; border-radius: 999px;
+    background: var(--bg-alt); border: 1px solid var(--line);
+    color: var(--ink); font-size: 12px; font-weight: 700; outline: none; cursor: pointer; flex-shrink: 0;
+}
+@media (max-width: 520px) {
+    .brand-text small { display: none; }
+    .header-actions .currency-select { padding: 0 7px; font-size: 11px; height: 34px; }
+}
 
 .btn-header {
     display: inline-flex; align-items: center; justify-content: center; height: 38px; padding: 0 18px;
