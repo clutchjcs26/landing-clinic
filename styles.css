@@ -56,10 +56,24 @@ button { background: none; border: 0; padding: 0; color: inherit; cursor: pointe
 .main-nav a { color: var(--muted); font-size: 14px; font-weight: 600; transition: color 180ms ease; }
 .main-nav a:hover { color: var(--ink); }
 
-.header-actions { display: flex; align-items: center; gap: 10px; }
+.header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.lang-switch {
+    display: inline-flex; align-items: center; padding: 3px; border-radius: 999px;
+    background: var(--bg-alt); border: 1px solid var(--line); flex-shrink: 0;
+}
+.lang-btn {
+    min-width: 32px; height: 28px; padding: 0 8px; border-radius: 999px;
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; color: var(--muted);
+    transition: background-color 180ms ease, color 180ms ease;
+}
+.lang-btn:hover { color: var(--ink); }
+.lang-btn.is-active { background: var(--slate); color: #ffffff; }
+.lang-switch--drawer { justify-self: start; margin-bottom: 12px; }
+
 .btn-header {
     display: inline-flex; align-items: center; justify-content: center; height: 38px; padding: 0 18px;
     border-radius: 999px; background: var(--slate); color: #ffffff; font-size: 13px; font-weight: 700;
+    white-space: nowrap; flex-shrink: 0;
     transition: background-color 180ms ease;
 }
 .btn-header:hover { background: var(--stage-accent); }
@@ -238,7 +252,7 @@ h1 em, h2 em { font-style: italic; color: var(--stage-accent); transition: color
     .section-head { flex-direction: column; align-items: flex-start; gap: 12px; }
 }
 @media (max-width: 760px) {
-    .main-nav { display: none; }
+    .main-nav, .btn-header { display: none; }
     .menu-toggle { display: inline-flex; }
     .spec-grid { grid-template-columns: 1fr; }
     .trust-grid { grid-template-columns: 1fr 1fr; text-align: left; }
