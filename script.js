@@ -9,30 +9,29 @@ const TRANSLATIONS = {
     pt: {
         pageTitle: "Clínica PrimeCare — Medicina Privada · Luanda",
         "brand.sub": "Medicina Privada · Luanda",
+        "nav.stats": "Indicadores",
         "nav.spec": "Especialidades",
         "nav.team": "Corpo Clínico",
         "nav.book": "Agendar",
         "header.cta": "Marcar Consulta ↗",
         "header.ctaMobile": "Agendar no WhatsApp",
-        "hero.status": "Maianga & Talatona · Seg–Sáb 07h30–20h",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Medicina serena,</span></span><span class="mask-line"><span class="mask-inner"><em>precisão clínica</em></span></span><span class="mask-line"><span class="mask-inner">sem tempo perdido.</span></span>',
-        "hero.lead": "Consultas transparentes, diagnóstico no local e laboratório com resultados digitais em 24 horas — agendamento direto no WhatsApp em menos de 1 minuto.",
-        "hero.ctaPrimary": "Agendar Consulta",
-        "hero.ctaSecondary": "Ver Especialidades",
-        "hero.scroll": "Scroll para explorar",
-        "stage.pick": "Selecionar",
-        "stage.t0": "Geral",
-        "stage.t1": "Pediatria",
-        "stage.t2": "Cardio",
-        "stage.t3": "Lab 24h",
-        "marquee.text": "<span>EXAMES COM LAUDO PDF EM 24H</span><i>✦</i><span>ECG E ANÁLISES NO LOCAL</span><i>✦</i><span>CONSULTAS COM HORA MARCADA</span><i>✦</i><span>ATENDIMENTO EM PORTUGUÊS E INGLÊS</span><i>✦</i>",
+        "hero.status": "Vagas disponíveis hoje · Maianga & Talatona",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Cuidado médico</span></span><span class="mask-line"><span class="mask-inner"><em>claro, sereno</em></span></span><span class="mask-line"><span class="mask-inner">e sem espera.</span></span>',
+        "hero.lead": "Consultas com honorários transparentes, ECG e análises clínicas no local, e laudos enviados em PDF em 24 horas — agendamento direto no WhatsApp.",
+        "hero.ctaPrimary": "Agendar Consulta →",
+        "hero.ctaSecondary": "Explorar Especialidades",
+        "tele.kicker": "PROTOCOLO PRIMECARE",
+        "tele.title": "Resultados digitais em 24h",
+        "tele.desc": "Seg–Sáb · 07h30–20h00 · Atendimento bilingue PT/EN",
+        "stat.s1": "Consultas realizadas",
+        "stat.s2": "Entrega de laudos PDF",
+        "stat.s3": "Triagem média",
+        "stat.s4": "Pacientes recomendam",
         "spec.eyebrow": "Especialidades & Honorários Transparentes",
-        "spec.title": "Escolhe a especialidade,<br><em>marca sem burocracia.</em>",
-        "spec.lead": "Toca em qualquer área clínica para pré-selecionar a consulta e abrir a agenda direta.",
-        "trust.m1": "Laudos em PDF",
-        "trust.m2": "Triagem média",
-        "trust.m3": "Pacientes",
-        "manifesto.lines": '<span>CIÊNCIA CLARA.</span><span class="serif-line">Escuta humana.</span><span>SAÚDE EM PAZ.</span>',
+        "spec.title": "Seleciona a especialidade,<br><em>vê o que está incluído.</em>",
+        "spec.lead": "Alterna entre as áreas clínicas para consultar valores nas 4 moedas e pré-selecionar a tua consulta.",
+        "spec.feeLabel": "Honorário de consulta",
+        "spec.bookThis": "Agendar esta especialidade →",
         "team.eyebrow": "Corpo Clínico",
         "team.title": "Médicos dedicados <em>ao teu acompanhamento.</em>",
         "team.lead": "Clica num médico para incluir a sua preferência diretamente no pedido de consulta.",
@@ -77,33 +76,32 @@ const TRANSLATIONS = {
     en: {
         pageTitle: "PrimeCare Clinic — Private Healthcare · Luanda",
         "brand.sub": "Private Medicine · Luanda",
+        "nav.stats": "Metrics",
         "nav.spec": "Specialties",
         "nav.team": "Doctors",
         "nav.book": "Book Visit",
         "header.cta": "Book Visit ↗",
         "header.ctaMobile": "Book on WhatsApp",
-        "hero.status": "Maianga & Talatona · Mon–Sat 07:30–20:00",
-        "hero.title": '<span class="mask-line"><span class="mask-inner">Calm healthcare,</span></span><span class="mask-line"><span class="mask-inner"><em>clinical precision</em></span></span><span class="mask-line"><span class="mask-inner">without waiting rooms.</span></span>',
-        "hero.lead": "Transparent fees, on-site diagnostics, and 24-hour digital lab reports — book directly on WhatsApp in under a minute.",
-        "hero.ctaPrimary": "Book Consultation",
-        "hero.ctaSecondary": "View Specialties",
-        "hero.scroll": "Scroll to explore",
-        "stage.pick": "Select",
-        "stage.t0": "General",
-        "stage.t1": "Pediatrics",
-        "stage.t2": "Cardiology",
-        "stage.t3": "24h Lab",
-        "marquee.text": "<span>24H DIGITAL PDF LAB REPORTS</span><i>✦</i><span>ON-SITE ECG &amp; DIAGNOSTICS</span><i>✦</i><span>ON-TIME APPOINTMENTS</span><i>✦</i><span>BILINGUAL PORTUGUESE &amp; ENGLISH</span><i>✦</i>",
+        "hero.status": "Same-day slots open · Maianga & Talatona",
+        "hero.title": '<span class="mask-line"><span class="mask-inner">Calm healthcare,</span></span><span class="mask-line"><span class="mask-inner"><em>clear precision</em></span></span><span class="mask-line"><span class="mask-inner">and zero queues.</span></span>',
+        "hero.lead": "Transparent fees, on-site ECG & clinical lab, and digital PDF reports delivered in 24 hours — direct scheduling on WhatsApp.",
+        "hero.ctaPrimary": "Book Consultation →",
+        "hero.ctaSecondary": "Explore Specialties",
+        "tele.kicker": "PRIMECARE STANDARD",
+        "tele.title": "Digital lab reports in 24h",
+        "tele.desc": "Mon–Sat · 07:30–20:00 · Bilingual PT/EN care",
+        "stat.s1": "Consultations delivered",
+        "stat.s2": "PDF report turnaround",
+        "stat.s3": "Average check-in",
+        "stat.s4": "Patients recommend us",
         "spec.eyebrow": "Specialties & Transparent Fees",
-        "spec.title": "Select a specialty,<br><em>book without friction.</em>",
-        "spec.lead": "Tap any department below to pre-select your consultation and lock in your slot.",
-        "trust.m1": "PDF Lab Reports",
-        "trust.m2": "Avg. check-in",
-        "trust.m3": "Patient score",
-        "manifesto.lines": '<span>CLEAR SCIENCE.</span><span class="serif-line">Human listening.</span><span>PEACE OF MIND.</span>',
+        "spec.title": "Select a specialty,<br><em>see exactly what's included.</em>",
+        "spec.lead": "Switch departments below to view fees in 4 currencies and pre-select your consultation.",
+        "spec.feeLabel": "Consultation fee",
+        "spec.bookThis": "Book this specialty →",
         "team.eyebrow": "Clinical Team",
         "team.title": "Dedicated doctors <em>focused on you.</em>",
-        "team.lead": "Tap a physician to attach your preference automatically to the appointment request.",
+        "team.lead": "Tap a physician to attach your preference automatically to your appointment request.",
         "book.eyebrow": "Digital Front Desk · WhatsApp",
         "book.title": "Schedule your visit <em>in 40 seconds.</em>",
         "book.lead": "No hold music. Complete the brief below to send a structured request directly to PrimeCare reception.",
@@ -145,10 +143,10 @@ const TRANSLATIONS = {
 };
 
 const SPECIALTIES = [
-    { value: "general", num: "01", word: "CUIDADO", edge: "#071718", center: "#134a48", accent: "#5eead4", glow: "rgba(94,234,212,0.3)", priceAoa: 15000, img: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=82", pt: { idx: "01 / 04 — MEDICINA FAMILIAR", status: "Vagas hoje", note: "Consulta completa", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo." }, en: { idx: "01 / 04 — FAMILY CARE", status: "Slots today", note: "Full visit", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care." } },
-    { value: "pediatrics", num: "02", word: "INFÂNCIA", edge: "#081422", center: "#1a3c63", accent: "#7dd3fc", glow: "rgba(125,211,252,0.3)", priceAoa: 18000, img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1200&q=82", pt: { idx: "02 / 04 — PEDIATRIA", status: "Atendimento suave", note: "Consulta pediátrica", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo." }, en: { idx: "02 / 04 — PEDIATRICS", status: "Gentle care", note: "Pediatric visit", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting." } },
-    { value: "cardiology", num: "03", word: "CORAÇÃO", edge: "#1b0d10", center: "#501f29", accent: "#fca5a5", glow: "rgba(252,165,165,0.28)", priceAoa: 28000, img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1200&q=82", pt: { idx: "03 / 04 — CARDIOLOGIA", status: "ECG incluído", note: "Consulta + ECG", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local." }, en: { idx: "03 / 04 — CARDIOLOGY", status: "ECG included", note: "Visit + ECG", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG." } },
-    { value: "lab", num: "04", word: "PRECISÃO", edge: "#071814", center: "#15463b", accent: "#6ee7b7", glow: "rgba(110,231,183,0.3)", priceAoa: 8000, isFrom: true, img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=82", pt: { idx: "04 / 04 — LABORATÓRIO", status: "Laudo em 24h", note: "Análises clínicas", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF." }, en: { idx: "04 / 04 — LABORATORY", status: "24h PDF reports", note: "Lab panels", title: "On-Site Laboratory", desc: "Routine blood panels and rapid tests with secure digital PDF delivery." } },
+    { value: "general", num: "01", priceAoa: 15000, img: "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=82", pt: { short: "Clínica Geral", status: "Vagas hoje", note: "Consulta completa", title: "Clínica Geral & Família", desc: "Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.", items: ["Avaliação clínica completa e sinais vitais", "Prescrição digital e pedido de exames", "Acompanhamento de resultados via WhatsApp"] }, en: { short: "General Care", status: "Slots today", note: "Full visit", title: "General & Family Care", desc: "Preventive checkups, attentive diagnosis, prescriptions, and ongoing family care.", items: ["Comprehensive clinical & vitals assessment", "Digital prescriptions & lab referrals", "Follow-up result review via WhatsApp"] } },
+    { value: "pediatrics", num: "02", priceAoa: 18000, img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=1000&q=82", pt: { short: "Pediatria", status: "Atendimento suave", note: "Consulta pediátrica", title: "Pediatria Dedicada", desc: "Cuidado especializado para bebés, crianças e adolescentes num ambiente tranquilo.", items: ["Consultório acolhedor preparado para crianças", "Plano de crescimento e vacinação atualizado", "Apoio direto aos pais pós-consulta"] }, en: { short: "Pediatrics", status: "Gentle care", note: "Pediatric visit", title: "Dedicated Pediatrics", desc: "Specialized care for infants, children, and teens in a warm, calm setting.", items: ["Calm, child-friendly consultation room", "Growth tracking & immunization guidance", "Direct post-visit parent support"] } },
+    { value: "cardiology", num: "03", priceAoa: 28000, img: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=1000&q=82", pt: { short: "Cardiologia", status: "ECG incluído", note: "Consulta + ECG", title: "Cardiologia Moderna", desc: "Avaliação do coração, controlo da pressão arterial e diagnóstico preciso no local.", items: ["Eletrocardiograma (ECG) realizado na hora", "Avaliação de hipertensão e risco cardiovascular", "Relatório médico pronto no mesmo dia"] }, en: { short: "Cardiology", status: "ECG included", note: "Visit + ECG", title: "Modern Cardiology", desc: "Heart health evaluation, blood pressure care, and accurate on-site ECG.", items: ["On-site 12-lead ECG included", "Hypertension & preventive heart screening", "Same-day clinical summary report"] } },
+    { value: "lab", num: "04", priceAoa: 8000, isFrom: true, img: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1000&q=82", pt: { short: "Laboratório", status: "Laudo em 24h", note: "Análises clínicas", title: "Laboratório Próprio", desc: "Exames de rotina e testes rápidos com envio seguro dos resultados em PDF.", items: ["Colheita rápida e sem filas de manhã", "Hemograma, perfil lipídico, glicemia e mais", "Envio confidencial em PDF pelo WhatsApp/Email"] }, en: { short: "24h Lab", status: "24h PDF reports", note: "Lab panels", title: "On-Site Laboratory", desc: "Routine blood panels and rapid tests with secure digital PDF delivery.", items: ["Fast morning sample collection, zero queues", "Full blood panels, lipids, glucose & rapid tests", "Confidential PDF report via WhatsApp/Email"] } },
 ];
 
 const DOCTORS = [
@@ -160,112 +158,61 @@ const DOCTORS = [
 const params = new URLSearchParams(window.location.search);
 let currentLang = params.get("lang") === "en" ? "en" : "pt";
 let currentCur = CURRENCIES[params.get("cur")?.toUpperCase()] ? params.get("cur").toUpperCase() : "AOA";
-let currentStage = 0;
 let activeSpecVal = "general";
 let pickedDoctor = "";
-let slideSlot = "a";
-let autoTimer = null;
 let hasInitializedLang = false;
 
-function formatPrice(aoa, isFrom = false) {
-    const c = CURRENCIES[currentCur];
-    return `${isFrom ? TRANSLATIONS[currentLang].fromPrefix : ""}${c.fmt(aoa * c.rate)}`;
-}
-
+function formatPrice(aoa, isFrom = false) { const c = CURRENCIES[currentCur]; return `${isFrom ? TRANSLATIONS[currentLang].fromPrefix : ""}${c.fmt(aoa * c.rate)}`; }
 const toastEl = document.getElementById("toast");
 let toastTimer;
 function showToast(msg) { toastEl.textContent = msg; toastEl.classList.add("is-visible"); clearTimeout(toastTimer); toastTimer = setTimeout(() => toastEl.classList.remove("is-visible"), 2400); }
 
-const rootEl = document.documentElement;
-const giantWordEl = document.getElementById("hero-giant-word");
-function setUniverse(idx, animate = true) {
-    currentStage = idx;
-    const s = SPECIALTIES[idx];
-    const copy = s[currentLang];
-    rootEl.style.setProperty("--hero-edge", s.edge);
-    rootEl.style.setProperty("--hero-center", s.center);
-    rootEl.style.setProperty("--accent", s.accent);
-    rootEl.style.setProperty("--accent-glow", s.glow);
-
-    if (animate && giantWordEl.textContent !== s.word) {
-        giantWordEl.classList.add("is-switching");
-        setTimeout(() => { giantWordEl.textContent = s.word; giantWordEl.classList.remove("is-switching"); }, 180);
-    } else { giantWordEl.textContent = s.word; }
-
-    document.getElementById("hero-index").textContent = copy.idx;
-    document.getElementById("dossier-status").textContent = copy.status;
-    document.getElementById("dossier-note").textContent = copy.note;
-    document.getElementById("dossier-title").textContent = copy.title;
-    document.getElementById("dossier-desc").textContent = copy.desc;
-    document.getElementById("dossier-price").textContent = formatPrice(s.priceAoa, s.isFrom);
-
-    const cur = slideSlot === "a" ? document.getElementById("hero-slide-a") : document.getElementById("hero-slide-b");
-    const next = slideSlot === "a" ? document.getElementById("hero-slide-b") : document.getElementById("hero-slide-a");
-    if (animate && cur.src !== s.img) {
-        next.classList.remove("is-exiting", "is-active");
-        next.src = s.img; next.alt = copy.title; next.removeAttribute("aria-hidden");
-        void next.offsetWidth;
-        cur.classList.remove("is-active"); cur.classList.add("is-exiting"); cur.setAttribute("aria-hidden", "true");
-        next.classList.add("is-active");
-        slideSlot = slideSlot === "a" ? "b" : "a";
-    } else { cur.src = s.img; cur.alt = copy.title; }
-
-    document.querySelectorAll(".orb-item").forEach((b, i) => { b.classList.toggle("is-active", i === idx); b.setAttribute("aria-selected", String(i === idx)); });
-}
-function startAuto() {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    clearInterval(autoTimer);
-    autoTimer = setInterval(() => setUniverse((currentStage + 1) % SPECIALTIES.length, true), 5800);
-}
-document.querySelectorAll(".orb-item").forEach((b) => b.addEventListener("click", () => { setUniverse(Number(b.dataset.stage), true); startAuto(); }));
-
+const specTabsEl = document.getElementById("spec-tabs");
 const specSelectEl = document.getElementById("c-spec");
 const feeDisplayEl = document.getElementById("selected-fee-display");
-function syncSelectedSpec(val, scrollToForm = false) {
+
+function renderSpecTabs() {
+    specTabsEl.innerHTML = SPECIALTIES.map((s) => `
+        <button type="button" class="spec-tab-btn${s.value === activeSpecVal ? " is-active" : ""}" role="tab" aria-selected="${s.value === activeSpecVal}" data-val="${s.value}">
+            <span>${s.num}</span>
+            <strong>${s[currentLang].short}</strong>
+            <em>${formatPrice(s.priceAoa, s.isFrom)}</em>
+        </button>
+    `).join("");
+    specTabsEl.querySelectorAll(".spec-tab-btn").forEach((b) => b.addEventListener("click", () => syncSelectedSpec(b.dataset.val, false, true)));
+}
+
+function syncSelectedSpec(val, scrollToForm = false, animateStage = false) {
     activeSpecVal = val;
     specSelectEl.value = val;
     const s = SPECIALTIES.find((x) => x.value === val) || SPECIALTIES[0];
-    feeDisplayEl.textContent = `${s[currentLang].title} · ${formatPrice(s.priceAoa, s.isFrom)}`;
-    renderLedger();
-    if (scrollToForm) {
-        document.getElementById("agendar").scrollIntoView({ behavior: "smooth" });
-        revealTargetSection("#agendar");
-    }
-}
-document.getElementById("dossier-select").addEventListener("click", () => syncSelectedSpec(SPECIALTIES[currentStage].value, true));
-specSelectEl.addEventListener("change", () => syncSelectedSpec(specSelectEl.value, false));
+    const copy = s[currentLang];
+    document.getElementById("spec-stage-img").src = s.img;
+    document.getElementById("spec-stage-img").alt = copy.title;
+    document.getElementById("spec-stage-status").textContent = copy.status;
+    document.getElementById("spec-stage-note").textContent = copy.note;
+    document.getElementById("spec-stage-title").textContent = copy.title;
+    document.getElementById("spec-stage-desc").textContent = copy.desc;
+    document.getElementById("spec-stage-price").textContent = formatPrice(s.priceAoa, s.isFrom);
+    document.getElementById("spec-stage-list").innerHTML = copy.items.map((it) => `<li>${it}</li>`).join("");
+    feeDisplayEl.textContent = `${copy.title} · ${formatPrice(s.priceAoa, s.isFrom)}`;
+    renderSpecTabs();
 
-const ledgerEl = document.getElementById("specialty-ledger");
-const previewFrame = document.getElementById("ledger-preview-frame");
-const previewImg = document.getElementById("ledger-preview-img");
-function updatePreview(s) {
-    if (previewImg.src !== s.img) {
-        previewFrame.classList.add("is-swapping");
-        setTimeout(() => { previewImg.src = s.img; previewImg.alt = s[currentLang].title; previewFrame.classList.remove("is-swapping"); }, 130);
+    if (animateStage && window.gsap && !reducedMotion) {
+        gsap.fromTo("#spec-stage-card .spec-stage-body > *", { y: 10, opacity: 0.3 }, { y: 0, opacity: 1, duration: 0.36, stagger: 0.04, ease: "power2.out", overwrite: "auto" });
     }
-    document.getElementById("ledger-preview-num").textContent = s.num;
-    document.getElementById("ledger-preview-status").textContent = s[currentLang].status;
+    if (scrollToForm) {
+        revealTargetSection("#agendar");
+        document.getElementById("agendar").scrollIntoView({ behavior: "smooth" });
+    }
 }
-function renderLedger() {
-    ledgerEl.innerHTML = SPECIALTIES.map((s) => `
-        <button type="button" class="spec-row${s.value === activeSpecVal ? " is-active" : ""}" data-val="${s.value}" data-cursor="AGENDAR">
-            <span class="s-num">${s.num}</span>
-            <span class="s-main"><h3>${s[currentLang].title}</h3><p>${s[currentLang].desc}</p></span>
-            <span class="s-right"><strong class="s-price">${formatPrice(s.priceAoa, s.isFrom)}</strong><span class="s-note">${s[currentLang].status}</span></span>
-        </button>
-    `).join("");
-    ledgerEl.querySelectorAll(".spec-row").forEach((row) => {
-        const s = SPECIALTIES.find((x) => x.value === row.dataset.val);
-        row.addEventListener("mouseenter", () => updatePreview(s));
-        row.addEventListener("click", () => { updatePreview(s); syncSelectedSpec(s.value, true); });
-    });
-    bindCursorTargets();
-}
+document.getElementById("spec-stage-cta").addEventListener("click", () => syncSelectedSpec(activeSpecVal, true, false));
+specSelectEl.addEventListener("change", () => syncSelectedSpec(specSelectEl.value, false, false));
 
 const doctorsGrid = document.getElementById("doctors-grid");
 function renderDoctors() {
     doctorsGrid.innerHTML = DOCTORS.map((d) => `
-        <button type="button" class="doctor-card${pickedDoctor === d.name ? " is-picked" : ""}" data-doc="${d.name}" data-spec="${d.spec}" data-cursor="ESCOLHER">
+        <button type="button" class="doctor-card${pickedDoctor === d.name ? " is-picked" : ""}" data-doc="${d.name}" data-spec="${d.spec}">
             <div class="doctor-photo"><img src="${d.img}" alt="${d.name}" loading="lazy"></div>
             <div class="doctor-info"><span class="doctor-role">${d[currentLang].role}</span><h3>${d.name}</h3><p>${d[currentLang].bio}</p></div>
         </button>
@@ -274,17 +221,16 @@ function renderDoctors() {
         c.addEventListener("click", () => {
             pickedDoctor = c.dataset.doc;
             document.getElementById("c-doctor").value = pickedDoctor;
-            syncSelectedSpec(c.dataset.spec, false);
+            syncSelectedSpec(c.dataset.spec, false, false);
             renderDoctors();
             showToast(`${pickedDoctor} — ${TRANSLATIONS[currentLang].toastPicked}`);
         });
     });
-    bindCursorTargets();
 }
 
 const curDesktop = document.getElementById("currency-select");
 const curMobile = document.getElementById("currency-select-mobile");
-function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; setUniverse(currentStage, false); syncSelectedSpec(activeSpecVal, false); }
+function setCurrency(cur) { if (!CURRENCIES[cur]) return; currentCur = cur; curDesktop.value = cur; curMobile.value = cur; syncSelectedSpec(activeSpecVal, false, false); }
 curDesktop.addEventListener("change", () => setCurrency(curDesktop.value));
 curMobile.addEventListener("change", () => setCurrency(curMobile.value));
 
@@ -299,8 +245,7 @@ function setLanguage(lang) {
     document.querySelectorAll("[data-i18n-html]").forEach((el) => { if (dict[el.dataset.i18nHtml]) el.innerHTML = dict[el.dataset.i18nHtml]; });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { if (dict[el.dataset.i18nPlaceholder]) el.setAttribute("placeholder", dict[el.dataset.i18nPlaceholder]); });
     document.querySelectorAll(".lang-btn").forEach((b) => { b.classList.toggle("is-active", b.dataset.lang === lang); b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
-    setUniverse(currentStage, false);
-    syncSelectedSpec(activeSpecVal, false);
+    syncSelectedSpec(activeSpecVal, false, false);
     renderDoctors();
     revealInView();
     hasInitializedLang = true;
@@ -323,11 +268,11 @@ bookingForm.addEventListener("submit", (e) => {
 
 const progressBar = document.getElementById("scroll-progress");
 const siteHeader = document.getElementById("top");
-const giantLayer = document.getElementById("hero-giant-layer");
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const finePointer = window.matchMedia("(pointer: fine)").matches && !reducedMotion;
 const revealEls = Array.from(document.querySelectorAll(".reveal"));
 function revealInView() {
-    const threshold = window.innerHeight * 0.98;
+    const threshold = window.innerHeight * 1.02;
     revealEls.forEach((el) => { if (!el.classList.contains("is-visible") && el.getBoundingClientRect().top <= threshold) el.classList.add("is-visible"); });
 }
 function revealTargetSection(hash) {
@@ -335,61 +280,22 @@ function revealTargetSection(hash) {
     const t = document.querySelector(hash);
     if (t) {
         const limitY = t.getBoundingClientRect().top + window.scrollY + window.innerHeight;
-        revealEls.forEach((el) => {
-            const elY = el.getBoundingClientRect().top + window.scrollY;
-            if (elY <= limitY || t.contains(el)) el.classList.add("is-visible");
-        });
+        revealEls.forEach((el) => { if (el.getBoundingClientRect().top + window.scrollY <= limitY || t.contains(el)) el.classList.add("is-visible"); });
     }
     setTimeout(revealInView, 150);
-    setTimeout(revealInView, 500);
 }
 window.addEventListener("scroll", () => {
     const st = window.scrollY;
     const max = document.documentElement.scrollHeight - window.innerHeight;
     progressBar.style.width = max > 0 ? `${(st / max) * 100}%` : "0%";
     siteHeader.classList.toggle("is-scrolled", st > 24);
-    if (!reducedMotion && st < window.innerHeight * 1.2) giantLayer.style.transform = `translateY(${st * 0.15}px)`;
-    if (!reducedMotion) {
-        document.querySelectorAll("[data-parallax]").forEach((el) => {
-            const offset = (el.getBoundingClientRect().top - window.innerHeight * 0.5) * (Number(el.dataset.parallax) || 0.05);
-            el.style.transform = `translateY(${offset.toFixed(1)}px)`;
-        });
-    }
     revealInView();
 }, { passive: true });
 if ("IntersectionObserver" in window && !reducedMotion) {
     const obs = new IntersectionObserver((entries) => entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("is-visible"); obs.unobserve(en.target); } }), { threshold: 0.01, rootMargin: "0px 0px 40px 0px" });
     revealEls.forEach((el) => obs.observe(el));
 } else { revealEls.forEach((el) => el.classList.add("is-visible")); }
-document.querySelectorAll('a[href^="#"]').forEach((l) => l.addEventListener("click", () => revealTargetSection(l.getAttribute("href"))));
 window.addEventListener("hashchange", () => revealTargetSection(window.location.hash));
-
-const finePointer = window.matchMedia("(pointer: fine)").matches && !reducedMotion;
-const cursorEl = document.getElementById("custom-cursor");
-const cursorLabel = document.getElementById("cursor-label");
-const visualFrame = document.getElementById("visual-frame");
-if (finePointer) {
-    let cx = 0, cy = 0, tx = 0, ty = 0;
-    document.addEventListener("mousemove", (e) => { tx = e.clientX; ty = e.clientY; cursorEl.classList.add("is-visible"); });
-    document.addEventListener("mouseleave", () => cursorEl.classList.remove("is-visible"));
-    (function loop() { cx += (tx - cx) * 0.18; cy += (ty - cy) * 0.18; cursorEl.style.left = `${cx}px`; cursorEl.style.top = `${cy}px`; requestAnimationFrame(loop); })();
-    const heroEl = document.getElementById("hero");
-    heroEl.addEventListener("mousemove", (e) => { const r = heroEl.getBoundingClientRect(); visualFrame.style.transform = `translate3d(${((e.clientX - r.left) / r.width - 0.5) * -14}px, ${((e.clientY - r.top) / r.height - 0.5) * -10}px, 0)`; });
-    heroEl.addEventListener("mouseleave", () => { visualFrame.style.transform = ""; });
-    document.querySelectorAll(".magnetic").forEach((btn) => {
-        btn.addEventListener("mousemove", (e) => { const r = btn.getBoundingClientRect(); btn.style.transform = `translate(${(e.clientX - (r.left + r.width / 2)) * 0.16}px, ${(e.clientY - (r.top + r.height / 2)) * 0.16}px)`; });
-        btn.addEventListener("mouseleave", () => { btn.style.transform = ""; });
-    });
-}
-function bindCursorTargets() {
-    if (!finePointer) return;
-    document.querySelectorAll("[data-cursor]").forEach((el) => {
-        if (el.dataset.cursorBound) return;
-        el.dataset.cursorBound = "1";
-        el.addEventListener("mouseenter", () => { cursorLabel.textContent = el.dataset.cursor; cursorEl.classList.add("is-expanded"); });
-        el.addEventListener("mouseleave", () => { cursorEl.classList.remove("is-expanded"); cursorLabel.textContent = ""; });
-    });
-}
 
 const menuToggle = document.getElementById("menu-toggle");
 const mobileDrawer = document.getElementById("mobile-drawer");
@@ -400,10 +306,68 @@ function closeDrawer() { mobileDrawer.classList.remove("is-open"); mobileDrawer.
 menuToggle.addEventListener("click", openDrawer);
 drawerClose.addEventListener("click", closeDrawer);
 drawerBackdrop.addEventListener("click", closeDrawer);
-document.querySelectorAll("[data-drawer-close]").forEach((el) => el.addEventListener("click", closeDrawer));
+document.querySelectorAll("[data-drawer-close]").forEach((el) => {
+    el.addEventListener("click", (e) => {
+        const href = el.getAttribute("href");
+        closeDrawer();
+        if (href && href.startsWith("#")) {
+            e.preventDefault();
+            revealTargetSection(href);
+            const target = document.querySelector(href);
+            if (target) { history.replaceState(null, "", href); requestAnimationFrame(() => target.scrollIntoView({ behavior: "smooth" })); }
+        }
+    });
+});
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && mobileDrawer.classList.contains("is-open")) closeDrawer(); });
 
 setCurrency(currentCur);
 setLanguage(currentLang);
-bindCursorTargets();
-startAuto();
+
+/* Calm GSAP + ScrollTrigger + Lenis Medical Motion */
+(function initPrimeCareMotion() {
+    if (reducedMotion || !window.gsap) return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    let lenis = null;
+    if (window.Lenis && finePointer) {
+        lenis = new Lenis({ duration: 1.0, easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+        lenis.on("scroll", ScrollTrigger.update);
+        gsap.ticker.add((t) => lenis.raf(t * 1000));
+        gsap.ticker.lagSmoothing(0);
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+        if (a.hasAttribute("data-drawer-close")) return;
+        a.addEventListener("click", (e) => {
+            const hash = a.getAttribute("href");
+            const target = hash && hash !== "#" ? document.querySelector(hash) : null;
+            if (target) {
+                revealTargetSection(hash);
+                if (lenis) { e.preventDefault(); lenis.scrollTo(target, { offset: -64, duration: 0.85 }); history.replaceState(null, "", hash); }
+            }
+        });
+    });
+
+    document.querySelectorAll("[data-count]").forEach((el) => {
+        const end = Number(el.dataset.count) || 0;
+        const prefix = el.dataset.prefix || "";
+        const suffix = el.dataset.suffix || "";
+        const useSep = el.dataset.format === "sep";
+        const obj = { n: 0 };
+        ScrollTrigger.create({
+            trigger: el,
+            start: "top 92%",
+            once: true,
+            onEnter: () => gsap.to(obj, {
+                n: end,
+                duration: 1.15,
+                ease: "power2.out",
+                onUpdate: () => {
+                    const rounded = Math.round(obj.n);
+                    const str = useSep ? rounded.toLocaleString("pt-PT") : String(rounded);
+                    el.textContent = `${prefix}${str}${suffix}`;
+                },
+            }),
+        });
+    });
+})();

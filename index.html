@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Clínica PrimeCare — Medicina privada de precisão em Luanda. Especialidades, laboratório próprio e agendamento imediato no WhatsApp.">
-    <meta name="theme-color" content="#081a1b">
+    <meta name="theme-color" content="#f4f8f7">
     <title>Clínica PrimeCare — Medicina Privada · Luanda</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23081a1b'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%235eead4' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b2627'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%235eead4' stroke-width='5' stroke-linecap='square'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,7 +14,6 @@
 </head>
 <body>
     <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-    <div class="custom-cursor" id="custom-cursor" aria-hidden="true"><span class="cursor-label" id="cursor-label"></span></div>
 
     <header class="site-header" id="top">
         <div class="header-inner">
@@ -27,6 +26,7 @@
             </a>
 
             <nav class="main-nav" aria-label="Navegação principal">
+                <a href="#metricas" data-i18n="nav.stats">Indicadores</a>
                 <a href="#especialidades" data-i18n="nav.spec">Especialidades</a>
                 <a href="#equipa" data-i18n="nav.team">Corpo Clínico</a>
                 <a href="#agendar" data-i18n="nav.book">Agendar</a>
@@ -43,7 +43,7 @@
                     <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
                     <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
                 </div>
-                <a class="header-cta magnetic" href="#agendar" data-i18n="header.cta">Marcar Consulta ↗</a>
+                <a class="header-cta" href="#agendar" data-i18n="header.cta">Marcar Consulta ↗</a>
                 <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
                     <span></span><span></span>
                 </button>
@@ -60,9 +60,10 @@
             </button>
         </div>
         <nav class="drawer-nav" aria-label="Links móveis">
-            <a href="#especialidades" data-drawer-close><em>01</em><span data-i18n="nav.spec">Especialidades</span></a>
-            <a href="#equipa" data-drawer-close><em>02</em><span data-i18n="nav.team">Corpo Clínico</span></a>
-            <a href="#agendar" data-drawer-close><em>03</em><span data-i18n="nav.book">Agendar</span></a>
+            <a href="#metricas" data-drawer-close><em>01</em><span data-i18n="nav.stats">Indicadores</span></a>
+            <a href="#especialidades" data-drawer-close><em>02</em><span data-i18n="nav.spec">Especialidades</span></a>
+            <a href="#equipa" data-drawer-close><em>03</em><span data-i18n="nav.team">Corpo Clínico</span></a>
+            <a href="#agendar" data-drawer-close><em>04</em><span data-i18n="nav.book">Agendar</span></a>
         </nav>
         <div class="drawer-footer">
             <div class="drawer-controls">
@@ -77,157 +78,105 @@
                     <option value="BRL">R$</option>
                 </select>
             </div>
-            <a class="btn btn-mint btn-block" href="#agendar" data-drawer-close data-i18n="header.ctaMobile">Agendar no WhatsApp</a>
+            <a class="btn btn-teal btn-block" href="#agendar" data-drawer-close data-i18n="header.ctaMobile">Agendar no WhatsApp</a>
         </div>
     </aside>
 
     <main>
-        <!-- ACT 01: FULL-BLEED ARCHITECTURAL MEDICAL HERO -->
-        <section class="hero-stage" id="hero">
-            <div class="hero-atmosphere" aria-hidden="true"></div>
-            <div class="hero-gridlines" aria-hidden="true"></div>
-            <div class="hero-giant-layer" id="hero-giant-layer" aria-hidden="true">
-                <span class="hero-giant-word" id="hero-giant-word">CUIDADO</span>
-            </div>
-
-            <div class="container hero-shell">
-                <div class="hero-top-meta">
-                    <span class="live-indicator"><i aria-hidden="true"></i><span data-i18n="hero.status">Maianga &amp; Talatona · Seg–Sáb 07h30–20h</span></span>
-                    <span class="hero-index" id="hero-index">01 / 04 — MEDICINA FAMILIAR</span>
-                </div>
-
-                <div class="hero-editorial-grid">
-                    <div class="hero-headline-col">
-                        <h1 class="display-title" data-i18n-html="hero.title">
-                            <span class="mask-line"><span class="mask-inner">Medicina serena,</span></span>
-                            <span class="mask-line"><span class="mask-inner"><em>precisão clínica</em></span></span>
-                            <span class="mask-line"><span class="mask-inner">sem tempo perdido.</span></span>
-                        </h1>
-                        <p class="hero-statement" data-i18n="hero.lead">
-                            Consultas transparentes, diagnóstico no local e laboratório com resultados digitais em 24 horas — agendamento direto no WhatsApp em menos de 1 minuto.
-                        </p>
-                        <div class="hero-cta-row">
-                            <a class="btn btn-mint magnetic" href="#agendar" data-cursor="AGENDAR">
-                                <span data-i18n="hero.ctaPrimary">Agendar Consulta</span>
-                                <span aria-hidden="true">→</span>
-                            </a>
-                            <a class="btn btn-ghost-light magnetic" href="#especialidades" data-cursor="VER" data-i18n="hero.ctaSecondary">Ver Especialidades</a>
-                        </div>
-                    </div>
-
-                    <div class="hero-visual-col">
-                        <div class="visual-frame" id="visual-frame" data-cursor="DETALHES">
-                            <img class="hero-slide is-active" id="hero-slide-a" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=82" alt="Consulta de Clínica Geral na PrimeCare">
-                            <img class="hero-slide" id="hero-slide-b" src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=82" alt="" aria-hidden="true">
-                            <div class="visual-frame-vignette" aria-hidden="true"></div>
-                        </div>
-
-                        <aside class="hero-dossier" aria-label="Especialidade em destaque">
-                            <div class="dossier-meta">
-                                <span id="dossier-status">Vagas hoje</span>
-                                <span id="dossier-note">Consulta completa</span>
-                            </div>
-                            <h2 id="dossier-title">Clínica Geral &amp; Família</h2>
-                            <p id="dossier-desc">Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.</p>
-                            <div class="dossier-foot">
-                                <strong class="dossier-price" id="dossier-price">15.000 Kz</strong>
-                                <button type="button" class="dossier-cta" id="dossier-select" data-cursor="AGENDAR">
-                                    <span data-i18n="stage.pick">Selecionar</span>
-                                    <span aria-hidden="true">→</span>
-                                </button>
-                            </div>
-                        </aside>
+        <!-- =========================================================
+             ACT 01: BRIGHT SWISS ARCHITECTURAL HEALTHCARE HERO (UNIQUE!)
+             ========================================================= -->
+        <section class="swiss-hero" id="hero">
+            <div class="container swiss-hero-grid">
+                <div class="swiss-copy">
+                    <span class="status-pill"><i aria-hidden="true"></i><span data-i18n="hero.status">Vagas disponíveis hoje · Maianga &amp; Talatona</span></span>
+                    <h1 class="swiss-title" data-i18n-html="hero.title">
+                        <span class="mask-line"><span class="mask-inner">Cuidado médico</span></span>
+                        <span class="mask-line"><span class="mask-inner"><em>claro, sereno</em></span></span>
+                        <span class="mask-line"><span class="mask-inner">e sem espera.</span></span>
+                    </h1>
+                    <p class="swiss-lead" data-i18n="hero.lead">
+                        Consultas com honorários transparentes, ECG e análises clínicas no local, e laudos enviados em PDF em 24 horas — agendamento direto no WhatsApp.
+                    </p>
+                    <div class="swiss-actions">
+                        <a class="btn btn-teal" href="#agendar" data-i18n="hero.ctaPrimary">Agendar Consulta →</a>
+                        <a class="btn btn-outline" href="#especialidades" data-i18n="hero.ctaSecondary">Explorar Especialidades</a>
                     </div>
                 </div>
 
-                <div class="universe-bar">
-                    <div class="orb-switcher" role="tablist" aria-label="Especialidades">
-                        <button type="button" class="orb-item is-active" role="tab" aria-selected="true" data-stage="0">
-                            <span class="orb-thumb"><img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=240&q=75" alt=""></span>
-                            <span class="orb-meta"><small>01</small><strong data-i18n="stage.t0">Geral</strong></span>
-                        </button>
-                        <button type="button" class="orb-item" role="tab" aria-selected="false" data-stage="1">
-                            <span class="orb-thumb"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=240&q=75" alt=""></span>
-                            <span class="orb-meta"><small>02</small><strong data-i18n="stage.t1">Pediatria</strong></span>
-                        </button>
-                        <button type="button" class="orb-item" role="tab" aria-selected="false" data-stage="2">
-                            <span class="orb-thumb"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=240&q=75" alt=""></span>
-                            <span class="orb-meta"><small>03</small><strong data-i18n="stage.t2">Cardio</strong></span>
-                        </button>
-                        <button type="button" class="orb-item" role="tab" aria-selected="false" data-stage="3">
-                            <span class="orb-thumb"><img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=240&q=75" alt=""></span>
-                            <span class="orb-meta"><small>04</small><strong data-i18n="stage.t3">Lab 24h</strong></span>
-                        </button>
+                <div class="swiss-visual">
+                    <div class="swiss-photo-frame" id="swiss-hero-photo">
+                        <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1200&q=84" alt="Consulta médica serena na Clínica PrimeCare">
                     </div>
-                    <div class="scroll-cue" aria-hidden="true">
-                        <span data-i18n="hero.scroll">Scroll para explorar</span>
-                        <span class="scroll-line"></span>
+                    <div class="telemetry-card">
+                        <span data-i18n="tele.kicker">PROTOCOLO PRIMECARE</span>
+                        <strong data-i18n="tele.title">Resultados digitais em 24h</strong>
+                        <p data-i18n="tele.desc">Seg–Sáb · 07h30–20h00 · Atendimento bilingue PT/EN</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- TRUST MARQUEE -->
-        <section class="marquee-band" aria-label="Diferenciais clínicos">
-            <div class="marquee-track">
-                <div class="marquee-group" data-i18n-html="marquee.text">
-                    <span>EXAMES COM LAUDO PDF EM 24H</span><i>✦</i>
-                    <span>ECG E ANÁLISES NO LOCAL</span><i>✦</i>
-                    <span>CONSULTAS COM HORA MARCADA</span><i>✦</i>
-                    <span>ATENDIMENTO EM PORTUGUÊS E INGLÊS</span><i>✦</i>
+        <!-- ACT 02: ANIMATED MEDICAL STATISTICS STRIP (GSAP COUNTERS) -->
+        <section class="stats-band" id="metricas" aria-label="Indicadores clínicos">
+            <div class="container stats-grid">
+                <div class="stat-pillar reveal">
+                    <strong data-count="8400" data-prefix="+" data-format="sep">+8.400</strong>
+                    <span data-i18n="stat.s1">Consultas realizadas</span>
                 </div>
-                <div class="marquee-group" aria-hidden="true" data-i18n-html="marquee.text">
-                    <span>EXAMES COM LAUDO PDF EM 24H</span><i>✦</i>
-                    <span>ECG E ANÁLISES NO LOCAL</span><i>✦</i>
-                    <span>CONSULTAS COM HORA MARCADA</span><i>✦</i>
-                    <span>ATENDIMENTO EM PORTUGUÊS E INGLÊS</span><i>✦</i>
+                <div class="stat-pillar reveal">
+                    <strong data-count="24" data-suffix="h">24h</strong>
+                    <span data-i18n="stat.s2">Entrega de laudos PDF</span>
+                </div>
+                <div class="stat-pillar reveal">
+                    <strong data-count="15" data-suffix=" min">15 min</strong>
+                    <span data-i18n="stat.s3">Triagem média</span>
+                </div>
+                <div class="stat-pillar reveal">
+                    <strong data-count="98" data-suffix="%">98%</strong>
+                    <span data-i18n="stat.s4">Pacientes recomendam</span>
                 </div>
             </div>
         </section>
 
-        <!-- ACT 02: WARM PORCELAIN SPECIALTY LEDGER -->
-        <section class="porcelain-section" id="especialidades">
+        <!-- ACT 03: INTERACTIVE SPECIALTY TAB SHOWCASE PANEL (UNIQUE!) -->
+        <section class="spec-panel-section" id="especialidades">
             <div class="container">
                 <div class="section-head reveal">
                     <div>
                         <p class="eyebrow" data-i18n="spec.eyebrow">Especialidades &amp; Honorários Transparentes</p>
-                        <h2 data-i18n-html="spec.title">Escolhe a especialidade,<br><em>marca sem burocracia.</em></h2>
+                        <h2 data-i18n-html="spec.title">Seleciona a especialidade,<br><em>vê o que está incluído.</em></h2>
                     </div>
-                    <p class="head-note" data-i18n="spec.lead">Toca em qualquer área clínica para pré-selecionar a consulta e abrir a agenda direta.</p>
+                    <p class="head-note" data-i18n="spec.lead">Alterna entre as áreas clínicas para consultar valores nas 4 moedas e pré-selecionar a tua consulta.</p>
                 </div>
 
-                <div class="ledger-split">
-                    <div class="ledger-preview-col">
-                        <div class="ledger-sticky">
-                            <div class="preview-frame" id="ledger-preview-frame">
-                                <img id="ledger-preview-img" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=900&q=82" alt="Especialidade clínica">
-                                <div class="preview-overlay">
-                                    <span id="ledger-preview-num">01</span>
-                                    <span id="ledger-preview-status">Vagas hoje</span>
-                                </div>
+                <div class="spec-tabs" role="tablist" aria-label="Especialidades médicas" id="spec-tabs"></div>
+
+                <div class="spec-stage-card reveal" id="spec-stage-card">
+                    <div class="spec-stage-media">
+                        <img id="spec-stage-img" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=82" alt="Clínica Geral">
+                        <span class="spec-stage-badge" id="spec-stage-status">Vagas hoje</span>
+                    </div>
+                    <div class="spec-stage-body">
+                        <span class="spec-stage-note" id="spec-stage-note">Consulta completa</span>
+                        <h3 id="spec-stage-title">Clínica Geral &amp; Família</h3>
+                        <p id="spec-stage-desc">Check-up preventivo, diagnóstico atento, receitas e acompanhamento contínuo.</p>
+                        <ul class="spec-stage-list" id="spec-stage-list"></ul>
+                        <div class="spec-stage-foot">
+                            <div>
+                                <small data-i18n="spec.feeLabel">Honorário de consulta</small>
+                                <strong id="spec-stage-price">15.000 Kz</strong>
                             </div>
-                            <div class="trust-metrics">
-                                <div><strong>24h</strong><span data-i18n="trust.m1">Laudos em PDF</span></div>
-                                <div><strong>15 min</strong><span data-i18n="trust.m2">Triagem média</span></div>
-                                <div><strong>4.9★</strong><span data-i18n="trust.m3">Pacientes</span></div>
-                            </div>
+                            <button type="button" class="btn btn-teal" id="spec-stage-cta" data-i18n="spec.bookThis">Agendar esta especialidade →</button>
                         </div>
                     </div>
-
-                    <div class="ledger-list" id="specialty-ledger"></div>
                 </div>
             </div>
         </section>
 
-        <!-- ACT 03: CLINICAL MANIFESTO + DOCTORS -->
+        <!-- ACT 04: ACCESSIBLE CLINICAL TEAM PROFILES -->
         <section class="doctors-section" id="equipa">
             <div class="container">
-                <div class="manifesto-type reveal" data-i18n-html="manifesto.lines">
-                    <span>CIÊNCIA CLARA.</span>
-                    <span class="serif-line">Escuta humana.</span>
-                    <span>SAÚDE EM PAZ.</span>
-                </div>
-
                 <div class="section-head reveal">
                     <div>
                         <p class="eyebrow" data-i18n="team.eyebrow">Corpo Clínico</p>
@@ -240,13 +189,8 @@
             </div>
         </section>
 
-        <!-- ACT 04: FULL-BLEED GLASSMORPHISM APPOINTMENT ATELIER -->
+        <!-- ACT 05: CALM ARCHITECTURAL APPOINTMENT SCHEDULER -->
         <section class="booking-atelier" id="agendar">
-            <div class="atelier-bg" aria-hidden="true">
-                <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1400&q=82" alt="" data-parallax="0.05">
-                <div class="atelier-scrim"></div>
-            </div>
-
             <div class="container atelier-grid">
                 <div class="atelier-copy reveal">
                     <p class="eyebrow eyebrow--light" data-i18n="book.eyebrow">Receção Digital · WhatsApp</p>
@@ -255,7 +199,7 @@
                     <div class="clinic-hours">
                         <div><span data-i18n="hours.locLabel">UNIDADES</span><strong>Maianga &amp; Talatona, Luanda</strong></div>
                         <div><span data-i18n="hours.timeLabel">HORÁRIO</span><strong data-i18n="hours.timeVal">Segunda a Sábado · 07h30 – 20h00</strong></div>
-                        <div><span data-i18n="hours.feeLabel">CONSULTA SELECIONADA</span><strong id="selected-fee-display">15.000 Kz</strong></div>
+                        <div><span data-i18n="hours.feeLabel">CONSULTA SELECIONADA</span><strong id="selected-fee-display">Clínica Geral &amp; Família · 15.000 Kz</strong></div>
                     </div>
                 </div>
 
@@ -311,7 +255,7 @@
 
                     <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
 
-                    <button type="submit" class="btn btn-whatsapp btn-block magnetic">
+                    <button type="submit" class="btn btn-whatsapp btn-block">
                         <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .15 5.34.15 11.91c0 2.1.55 4.15 1.59 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.57 0 11.91-5.34 11.91-11.91 0-3.18-1.24-6.17-3.46-8.41ZM12.07 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.25c0-5.46 4.44-9.9 9.91-9.9 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
                         <span data-i18n="form.submit">Confirmar Consulta no WhatsApp</span>
                     </button>
@@ -328,6 +272,9 @@
     </footer>
 
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
